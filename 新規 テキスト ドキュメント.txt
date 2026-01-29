@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>LoL初心者向け攻略サイト</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO用 -->
+  <meta name="description" content="League of Legends（LoL）初心者向け攻略サイト。Midレーンの基礎、チャンピオン解説、考え方を分かりやすく解説します。">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    header {
+      background: #020617;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #38bdf8;
+      font-size: 2rem;
+    }
+    nav {
+      background: #020617;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #e5e7eb;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    h2 {
+      margin-top: 0;
+      color: #38bdf8;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LoL初心者向け攻略サイト</h1>
+  <p>考え方を重視したLeague of Legends攻略</p>
+</header>
+
+<nav>
+  <a href="index.html">トップ</a>
+  <a href="champions.html">チャンピオン</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="contact.html">お問い合わせ</a>
+</nav>
+
+<main>
+  <div class="card">
+    <h2>このサイトについて</h2>
+    <p>
+      このサイトは、League of Legends（LoL）を始めたばかりの初心者〜中級者向けに、
+      「なぜそう動くのか」「何を意識すればいいのか」を重視して解説する攻略サイトです。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>初心者向けおすすめコンテンツ</h2>
+    <ul>
+      <li>Midレーンの立ち回り基礎</li>
+      <li>CSが安定しない原因と対策</li>
+      <li>ダメージトレードの考え方</li>
+      <li>初心者がやりがちなミス集</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>更新予定</h2>
+    <p>
+      ・チャンピオン別攻略（Mid中心）<br>
+      ・パッチごとの環境変化解説<br>
+      ・初心者向けビルドとその理由
+    </p>
+  </div>
+</main>
+
+<footer>
+  © 2026 LoL攻略サイト
+</footer>
+
+</body>
+</html>
